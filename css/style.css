@@ -1,0 +1,52 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 20px;
+    background-color: rgb(56, 123, 249);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 50px;
+}
+
+ul li {
+    width: 150px;
+    text-align: center;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    padding: 20px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    transition: 0.3s;
+}
+
+ul li a:hover {
+    background-color: rgb(0, 30, 255);
+    font-weight: bold;
+
+}
+
+body {
+    background-color: lightskyblue;
+}
+
+header {
+    background-color: rgb(56, 123, 249);
+
+    width: auto;
+}
+
+a.select {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-decoration-thickness: 3px;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
